@@ -5,7 +5,7 @@ on:
 
 jobs:
   Publish-Release-To-Website:
-    runs-on: ubuntu-latest
+    runs-on: ci-lab
     env:
       publish_path: _data/releases/
       publish_branch: master
